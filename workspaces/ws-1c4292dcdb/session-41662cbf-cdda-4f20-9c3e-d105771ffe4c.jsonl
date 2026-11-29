@@ -2,3 +2,4 @@
 {"type":"permission/preset","seq":0,"time":1795342659342,"data":{"preset":"workspace-write"}}
 {"type":"sandbox/mode","seq":1,"time":1795342659368,"data":{"mode":"workspace-write"}}
 {"type":"approval/policy","seq":2,"time":1795342659396,"data":{"policy":"ask"}}
+{"type":"session/end-seed","seq":3,"time":1795965861412,"data":{}}
