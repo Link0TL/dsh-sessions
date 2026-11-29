@@ -1,1 +1,1 @@
-{"version":2,"records":[{"host":"DESKTOP-H0LK7K9","at":"2026-11-23T15:52:12.969Z","direction":"push","events":3,"result":"ok"},{"host":"Link","at":"2026-11-29T15:24:15.698Z","direction":"push","events":4,"result":"ok"}]}
+{"version":2,"records":[{"host":"DESKTOP-H0LK7K9","at":"2026-11-23T15:52:12.969Z","direction":"push","events":3,"result":"ok"},{"host":"Link","at":"2026-11-29T15:24:15.698Z","direction":"push","events":4,"result":"ok"},{"host":"DESKTOP-H0LK7K9","at":"2026-11-29T15:27:51.742Z","direction":"pull","events":1,"result":"ok"}]}
